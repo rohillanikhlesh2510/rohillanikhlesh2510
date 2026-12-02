@@ -219,4 +219,3 @@ I am always interested in connecting with developers, exploring innovative ideas
 <p align="center"><i>Building today. Engineering tomorrow.</i></p>
 
 
-isko bdiya sa banado
