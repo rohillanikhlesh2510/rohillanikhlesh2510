@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <strong>Computer Science & Engineering Student | Full-Stack Developer | AI/ML Enthusiast</strong>
+  <strong>Computer Science & Engineering Student | Full-Stack Developer | AI/ML Enthusiast</strong> | Co-Founder
 </p>
 
 <p align="center">
