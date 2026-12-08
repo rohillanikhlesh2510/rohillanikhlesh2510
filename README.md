@@ -1,219 +1,242 @@
 # 👨‍💻 Nikhlesh Rohilla
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:312E81,100:EA580C&height=230&section=header&text=Nikhlesh%20Rohilla&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=58&descSize=17" width="100%" />
-</p>
+### Full-Stack Developer · AI/ML Enthusiast · Co-Founder
 
 <p align="center">
-  <strong>Computer Science & Engineering Student | Full-Stack Developer | AI/ML Enthusiast</strong> | Co-Founder
-</p>
-
-<p align="center">
-  Building scalable software products, intelligent applications, and technology-driven solutions to real-world problems.
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,35:172554,70:4338CA,100:EA580C&text=NIKHLESH%20ROHILLA&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Building%20Ideas%20Into%20Technology&descAlignY=58&descSize=17&animation=fadeIn" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nikhlesh-rohilla-82000a381/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:rohillanikhlesh7@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://bharatgram.live"><img src="https://img.shields.io/badge/BharatGram-Live-FF6B00?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://bharatgram.live"><img src="https://img.shields.io/badge/BharatGram-Explore-FF6B00?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Full-Stack+Development;Artificial+Intelligence+%26+Machine+Learning;Building+Real-World+Products;Learning+%7C+Building+%7C+Innovating" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Building+Real-World+Products;Turning+Ideas+Into+Scalable+Solutions" />
 </p>
 
 ---
 
-## 🧑‍💻 About Me
+## ✦ ABOUT ME
 
-I am a **Computer Science and Engineering student** passionate about software engineering, full-stack development, and artificial intelligence.
+I'm a Computer Science and Engineering student specializing in **Artificial Intelligence & Machine Learning**, passionate about building modern software products and intelligent applications.
 
-I enjoy transforming ideas into practical software products through problem-solving, modern technologies, and thoughtful engineering.
+I enjoy transforming ideas into practical solutions through software engineering, problem-solving, and emerging technologies.
 
-My interests span the entire development lifecycle — from designing intuitive user interfaces and building robust backend systems to integrating AI-powered capabilities.
+From developing intuitive user interfaces to engineering backend systems, databases, and AI-powered applications, I love exploring every layer of technology.
 
-### 🎯 Current Focus
+- 🎓 **Education:** B.Tech CSE (AI & ML)
+- 🏛️ **University:** K.R. Mangalam University
+- 💻 **Interests:** Full-Stack Development, AI/ML, Software Engineering
+- 🚀 **Projects:** BharatGram, NoteWise AI & ShareBite
+- ☁️ **Exploring:** LLMs, RAG, Cloud & System Design
 
-- 🚀 Building production-oriented full-stack web and mobile applications.
-- 🧠 Strengthening Data Structures and Algorithms.
-- 🤖 Exploring AI, Machine Learning, LLMs, and RAG.
-- 🗄️ Designing efficient backend architectures and databases.
-- ☁️ Learning cloud technologies and scalable system design.
+### CURRENTLY FOCUSED ON
+
+```text
+01  Full-Stack & Mobile Application Development
+02  Data Structures & Algorithms
+03  Artificial Intelligence & Machine Learning
+04  LLM Applications & Retrieval-Augmented Generation
+05  Backend Architecture & Database Engineering
+06  Scalable and Performance-Driven Systems
+```
 
 ---
 
-## 🚀 Featured Projects
+## ✦ FEATURED PROJECTS
 
-### 🟠 01. BharatGram — Social Networking Platform
+### 🟠 01. BharatGram
 
-<p>
+**A Social Networking Platform**
+
+<p align="center">
   <a href="https://bharatgram.live">
-    <img src="https://img.shields.io/badge/🌐_Explore_BharatGram-Live-FF6B00?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/EXPLORE_LIVE_PROJECT-FF6B00?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p>
 
 **India Connects Here.**
 
-A social networking platform designed to bring people, creators, and communities together through content sharing, real-time communication, and interactive digital experiences.
+A modern social networking platform designed to connect people, creators, and communities through content sharing, real-time communication, and interactive digital experiences.
 
 | Feature | Description |
-|---|---|
+|:---|:---|
 | Social Feed | Content creation and sharing |
 | Reels | Short-form video experiences |
 | Messaging | Real-time communication |
-| Voice & Video Calls | Integrated communication |
+| Voice & Video | Integrated communication |
 | Live Streaming | Interactive live sessions |
 | BharatBeats | Music and audio experiences |
-| AI Integration | AI-powered experiences |
+| Bharat AI | AI-powered experiences |
 
-**Tech Stack**
+**Technology Stack**
 
 `React.js` `Vite` `Node.js` `Express.js` `PostgreSQL` `Supabase` `Agora SDK` `Vercel` `Render`
 
 ---
 
-### 🟣 02. NoteWise AI — Intelligent Document Assistant
+### 🟣 02. NoteWise AI
+
+**An Intelligent Document Assistant**
 
 **Turning documents into interactive knowledge.**
 
-An AI-powered document assistant built around Retrieval-Augmented Generation (RAG), enabling users to interact with their documents through natural language.
+An AI-powered document assistant leveraging Retrieval-Augmented Generation (RAG), enabling users to interact with their documents through natural language.
 
 | Feature | Description |
-|---|---|
-| Multi-format Support | PDF, DOCX, PPTX, TXT, XLSX |
-| Document Q&A | Ask questions in natural language |
-| Contextual Retrieval | Retrieve relevant document information |
+|:---|:---|
+| Multi-format Processing | PDF, DOCX, PPTX, TXT, XLSX |
+| Document Q&A | Natural language interaction |
+| Contextual Retrieval | Relevant information retrieval |
 | AI Responses | Context-aware answers |
-| Knowledge Extraction | Simplified document analysis |
+| Knowledge Extraction | Document understanding |
 
-**Tech Stack**
+**Technology Stack**
 
 `Python` `AI/ML` `LLMs` `RAG` `Document Processing` `Vector Search`
 
 ---
 
-### 🟢 03. ShareBite — Food Sharing & Redistribution Platform
+### 🟢 03. ShareBite
 
-<p>
+**A Food Sharing & Redistribution Platform**
+
+<p align="center">
   <a href="https://sharebite-final.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐_Explore_ShareBite-Live-16A34A?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/EXPLORE_LIVE_PROJECT-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p>
 
-**Reducing food waste. Connecting communities. Creating impact.**
+**Reducing food waste. Connecting communities.**
 
-A community-driven food redistribution platform connecting food donors, NGOs, volunteers, recipients, and delivery partners.
+A community-driven platform designed to connect food donors, NGOs, volunteers, and recipients to make surplus food redistribution more accessible and efficient.
 
 | Feature | Description |
-|---|---|
+|:---|:---|
 | Food Donations | Surplus food listing and management |
-| Location Discovery | Nearby NGO and food discovery |
+| Location Discovery | Nearby food discovery |
 | Interactive Maps | Location-based coordination |
-| Volunteer Management | Volunteer and delivery coordination |
-| Real-time Tracking | Food distribution monitoring |
+| Volunteer Management | Distribution coordination |
+| Real-Time Tracking | Food distribution monitoring |
 
-**Tech Stack**
+**Technology Stack**
 
 `React Native` `JavaScript` `Supabase` `PostgreSQL` `Maps Integration`
 
 ---
 
-## ⚡ Technical Skills
+## ✦ TECHNICAL SKILLS
 
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,python,java,html,css" />
+  <img src="https://skillicons.dev/icons?i=js,python,java,html,css&theme=dark" />
 </p>
 
 ### Frontend & Mobile Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,flutter,expo" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,flutter,expo&theme=dark" />
 </p>
 
-### Backend & Database
+### Backend & Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,mysql,supabase,firebase" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,mysql,supabase,firebase&theme=dark" />
 </p>
 
 ### AI / ML & Data Science
 
 <p>
-  <img src="https://skillicons.dev/icons?i=pytorch,sklearn" />
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
 </p>
 
-### Tools & Deployment
+### Tools & Platforms
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,canva,vercel,netlify,render" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,canva,vercel,netlify,render&theme=dark" />
 </p>
 
 ---
 
-## 🧩 Core Competencies
+## ✦ CORE ENGINEERING SKILLS
 
 | Domain | Expertise |
-|---|---|
-| Data Structures & Algorithms | Problem-solving, optimization |
-| Full-Stack Engineering | Frontend, backend, APIs |
-| Artificial Intelligence | ML, LLMs, RAG |
-| Database Engineering | Schema design, SQL |
-| Cloud Technologies | Deployment, infrastructure |
-| Software Architecture | Scalable system design |
-| Real-time Systems | Communication, notifications |
+|:---|:---|
+| Software Development | Clean code, debugging, problem-solving |
+| Frontend Engineering | Responsive UI, modern interfaces |
+| Backend Engineering | REST APIs, server-side development |
+| Database Engineering | SQL, schema design, data management |
+| AI & Machine Learning | ML algorithms, LLMs, RAG |
+| Data Structures | Algorithms and optimization |
+| System Design | Architecture and scalability |
+| Deployment | Cloud hosting and application deployment |
 
 ---
 
-## 🏆 Engineering Philosophy
-
-- **Clean Code:** Readable, maintainable, reusable code.
-- **Scalability:** Designing applications for long-term growth.
-- **Problem Solving:** Practical solutions to real-world challenges.
-- **Performance:** Building efficient applications.
-- **Continuous Learning:** Exploring emerging technologies.
-- **Collaboration:** Teamwork and knowledge sharing.
-
----
-
-## 📊 GitHub Analytics
+## ✦ GITHUB CONTRIBUTION STREAK
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=rohillanikhlesh2510&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img width="49%" src="https://streak-stats.demolab.com/?user=rohillanikhlesh2510&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=rohillanikhlesh2510&theme=tokyonight&hide_border=true" width="85%" alt="GitHub Contribution Streak" />
 </p>
 
 <p align="center">
-  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohillanikhlesh2510&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rohillanikhlesh2510&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rohillanikhlesh2510&style=for-the-badge&color=6366F1" />
+  <i>Consistency is the key to engineering excellence.</i>
 </p>
 
 ---
 
-## 🤝 Let's Connect
+## ✦ CERTIFICATIONS & EXPERIENCE
 
-I am always interested in connecting with developers, exploring innovative ideas, contributing to open-source projects, and collaborating on challenging engineering initiatives.
+- 💼 **Frontend Developer Intern** — Saiket Systems
+- ☁️ **Microsoft Azure Fundamentals** — AZ-900
+- 🏆 **University Project Completion Certificate** — K.R. Mangalam University
+
+---
+
+## ✦ ENGINEERING MINDSET
+
+> Great software isn't just written. It's thoughtfully engineered.
+
+- **Clean Code** — Writing readable, maintainable, reusable code.
+- **Scalability** — Designing applications for future growth.
+- **Problem Solving** — Turning complex challenges into practical solutions.
+- **Performance** — Building efficient applications.
+- **Continuous Learning** — Exploring emerging technologies.
+- **Collaboration** — Learning, sharing, and building together.
+
+---
+
+## ✦ LET'S CONNECT
+
+I'm always interested in connecting with developers, founders, technology enthusiasts, and people working on innovative ideas.
+
+Whether it's software engineering, AI innovation, open-source collaboration, or building something meaningful — let's connect.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nikhlesh-rohilla-82000a381/"><img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:rohillanikhlesh7@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/nikhlesh-rohilla-82000a381/">
+    <img src="https://img.shields.io/badge/LinkedIn-LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:rohillanikhlesh7@gmail.com">
+    <img src="https://img.shields.io/badge/Email-SAY_HELLO-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://bharatgram.live">
+    <img src="https://img.shields.io/badge/BharatGram-VISIT_WEBSITE-FF6B00?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EA580C,50:312E81,100:0F172A&height=130&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EA580C,45:4338CA,100:020617&height=150&section=footer" width="100%" />
 </p>
 
-<h3 align="center">⚡ Code. Create. Engineer. Innovate.</h3>
-<p align="center"><i>Building today. Engineering tomorrow.</i></p>
+<h3 align="center">⚡ BUILD. INNOVATE. ENGINEER. REPEAT.</h3>
+
+<p align="center">
+  <i>Building today. Engineering tomorrow.</i>
+</p>
