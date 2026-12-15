@@ -10,7 +10,7 @@
  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#3B4A9A" stroke-opacity="0.45" stroke-width="0.8"/></pattern>
  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="38"/></filter>
  <clipPath id="card"><rect x="1" y="1" width="898" height="328" rx="18"/></clipPath>
- <clipPath id="type"><rect x="260" y="258" width="0" height="38"><animate attributeName="width" from="0" to="380" dur="2.6s" begin="0.6s" fill="freeze"/></rect></clipPath>
+ <clipPath id="type"><rect x="260" y="258" width="0" height="38"><animate attributeName="width" values="0;0;380;380;0;0" keyTimes="0;0.0833;0.5000;0.8333;0.9667;1" dur="6s" repeatCount="indefinite"/></rect></clipPath>
 </defs>
 <style>
  .s{animation:tw 3s ease-in-out infinite}
@@ -52,7 +52,7 @@
  <text x="450" y="284" text-anchor="middle" textLength="380" lengthAdjust="spacingAndGlyphs" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Courier New',monospace" font-size="21" font-weight="700" fill="#FB923C">building ideas into technology</text>
 </g>
 <rect x="260" y="265" width="3" height="26" fill="#60A5FA">
- <animate attributeName="x" from="260" to="640" dur="2.6s" begin="0.6s" fill="freeze"/>
- <animate attributeName="opacity" values="1;0;1" dur="1s" begin="3.3s" repeatCount="indefinite"/>
+ <animate attributeName="x" values="260;260;640;640;260;260" keyTimes="0;0.0833;0.5000;0.8333;0.9667;1" dur="6s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="1;0;1" dur="0.9s" begin="0s" repeatCount="indefinite"/>
 </rect>
 </svg>
