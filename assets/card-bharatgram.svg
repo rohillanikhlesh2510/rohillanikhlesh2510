@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="276" viewBox="0 0 300 276" role="img" aria-label="BharatGram project card">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101638"/><stop offset="1" stop-color="#080B1B"/></linearGradient>
+ <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F97316"/><stop offset="1" stop-color="#60A5FA"/></linearGradient>
+ <radialGradient id="gl" cx="100%" cy="0%" r="80%"><stop offset="0" stop-color="#F97316" stop-opacity="0.32"/><stop offset="1" stop-color="#F97316" stop-opacity="0"/></radialGradient>
+ <clipPath id="cp"><rect x="1" y="1" width="298" height="274" rx="16"/></clipPath>
+</defs>
+<style>.pl{animation:p 1.8s ease-in-out infinite}@keyframes p{0%,100%{opacity:.35}50%{opacity:1}}</style>
+<rect x="1" y="1" width="298" height="274" rx="16" fill="url(#bg)"/>
+<g clip-path="url(#cp)"><rect width="300" height="276" fill="url(#gl)"/><rect width="300" height="5" fill="url(#ac)"/></g>
+<rect x="1" y="1" width="298" height="274" rx="16" fill="none" stroke="#F97316" stroke-opacity="0.55" stroke-width="1.4"/>
+<text x="24" y="46" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" font-weight="800" fill="#F1F5F9">BharatGram</text>
+<text x="24" y="68" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-style="italic" fill="#F97316">India Connects Here.</text>
+<text x="24" y="99" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#94A3B8">Social platform with feed, reels,</text>
+<text x="24" y="118" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#94A3B8">real-time chat, voice/video calls</text>
+<text x="24" y="137" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#94A3B8">and live streaming.</text>
+<rect x="24.0" y="168" width="52.0" height="22" rx="11" fill="#F97316" fill-opacity="0.16" stroke="#F97316" stroke-opacity="0.5"/><text x="50.0" y="183" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Courier New',monospace" font-size="11" fill="#E2E8F0">React</text>
+<rect x="83.0" y="168" width="45.2" height="22" rx="11" fill="#F97316" fill-opacity="0.16" stroke="#F97316" stroke-opacity="0.5"/><text x="105.6" y="183" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Courier New',monospace" font-size="11" fill="#E2E8F0">Vite</text>
+<rect x="135.2" y="168" width="65.6" height="22" rx="11" fill="#F97316" fill-opacity="0.16" stroke="#F97316" stroke-opacity="0.5"/><text x="168.0" y="183" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Courier New',monospace" font-size="11" fill="#E2E8F0">Node.js</text>
+<rect x="207.8" y="168" width="65.6" height="22" rx="11" fill="#F97316" fill-opacity="0.16" stroke="#F97316" stroke-opacity="0.5"/><text x="240.6" y="183" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Courier New',monospace" font-size="11" fill="#E2E8F0">Express</text>
+<rect x="24.0" y="196" width="86.0" height="22" rx="11" fill="#F97316" fill-opacity="0.16" stroke="#F97316" stroke-opacity="0.5"/><text x="67.0" y="211" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Courier New',monospace" font-size="11" fill="#E2E8F0">PostgreSQL</text>
+<rect x="117.0" y="196" width="72.4" height="22" rx="11" fill="#F97316" fill-opacity="0.16" stroke="#F97316" stroke-opacity="0.5"/><text x="153.2" y="211" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Courier New',monospace" font-size="11" fill="#E2E8F0">Supabase</text>
+<rect x="196.4" y="196" width="52.0" height="22" rx="11" fill="#F97316" fill-opacity="0.16" stroke="#F97316" stroke-opacity="0.5"/><text x="222.4" y="211" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Courier New',monospace" font-size="11" fill="#E2E8F0">Agora</text>
+<circle class="pl" cx="30" cy="246" r="4.5" fill="#22C55E"/><text x="42" y="250" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.5" fill="#4ADE80">LIVE</text><text x="276" y="250" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#F97316">View project ↗</text></svg>

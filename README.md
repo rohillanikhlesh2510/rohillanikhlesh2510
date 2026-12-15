@@ -1,76 +1,69 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Nikhlesh Rohilla - building ideas into technology" />
+  <img src="./assets/header.svg" width="100%" alt="Nikhlesh Rohilla - Full-Stack Developer, AI/ML Enthusiast, Co-Founder" />
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=rohillanikhlesh2510&label=VISITORS&color=4338CA&style=flat-square" alt="Visitors" />
-  <img src="https://img.shields.io/badge/status-building-EA580C?style=flat-square" alt="Status" />
+  <img src="https://img.shields.io/badge/status-building-EA580C?style=flat-square" alt="Status: building" />
   <img src="https://img.shields.io/badge/open_to-internships-16A34A?style=flat-square" alt="Open to internships" />
   <img src="https://img.shields.io/badge/Azure-AZ--900-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="AZ-900" />
+  <img src="https://img.shields.io/github/followers/rohillanikhlesh2510?style=flat-square&color=4F46E5&logo=github" alt="Followers" />
 </p>
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
-<h3 align="center">👋 About</h3>
+<!-- ═══════════ 01 · ABOUT ═══════════ -->
+<p align="center"><img src="./assets/sec-about.svg" width="100%" alt="About me" /></p>
 
 <p align="center">
-  B.Tech CSE (AI &amp; ML) student at <b>K.R. Mangalam University</b>.<br>
-  I take ideas all the way to live products: UI, API, database and deployment.<br>
-  Currently building <b>NoteWise AI</b>, sharpening <b>DSA</b> and learning <b>system design</b>.
+  <img src="./assets/terminal.svg" width="80%" alt="Terminal: Nikhlesh Rohilla, B.Tech CSE (AI & ML), building NoteWise AI, stack React Node.js Supabase PostgreSQL Python" />
 </p>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
+<!-- ═══════════ 02 · PROJECTS ═══════════ -->
+<p align="center"><img src="./assets/sec-projects.svg" width="100%" alt="Featured projects" /></p>
 
-<h3 align="center">🚀 Projects</h3>
-
-<table>
+<table align="center">
 <tr>
-<td width="33%" valign="top">
-
-#### 🟠 BharatGram
-*India Connects Here.*
-
-Social platform with feed, reels, real-time chat, voice/video calls and live streaming.
-
-`React` `Vite` `Node.js` `Express` `PostgreSQL` `Supabase` `Agora`
-
-**[Live demo ↗](https://bharatgram.live)**
-
+<td width="33%" align="center">
+  <a href="https://bharatgram.live"><img src="./assets/card-bharatgram.svg" width="100%" alt="BharatGram" /></a>
 </td>
-<td width="33%" valign="top">
-
-#### 🟣 NoteWise AI
-*Documents → interactive knowledge.*
-
-RAG assistant to ask questions over PDF, DOCX, PPTX, TXT and XLSX files.
-
-`Python` `LLMs` `RAG` `Vector Search`
-
-🚧 **In progress**
-
+<td width="33%" align="center">
+  <img src="./assets/card-notewise.svg" width="100%" alt="NoteWise AI (in progress)" />
 </td>
-<td width="33%" valign="top">
-
-#### 🟢 ShareBite
-*Reducing food waste.*
-
-Connects food donors, NGOs, volunteers and recipients with maps and live tracking.
-
-`React Native` `Supabase` `PostgreSQL` `Maps`
-
-**[Live demo ↗](https://sharebite-final.vercel.app/)**
-
+<td width="33%" align="center">
+  <a href="https://sharebite-final.vercel.app/"><img src="./assets/card-sharebite.svg" width="100%" alt="ShareBite" /></a>
 </td>
 </tr>
 </table>
 
+<details>
+<summary><b>🔍 Feature details</b></summary>
+<br>
+
+- **BharatGram:** social feed, reels, real-time messaging, voice and video calls, live streaming, BharatBeats (music), Bharat AI
+- **NoteWise AI:** multi-format document processing, natural-language Q&A, contextual retrieval
+- **ShareBite:** food donation listings, nearby discovery, interactive maps, volunteer coordination, real-time distribution tracking
+
+</details>
+
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
-<h3 align="center">🧰 Tech Stack</h3>
+<!-- ═══════════ 03 · TECH STACK ═══════════ -->
+<p align="center"><img src="./assets/sec-stack.svg" width="100%" alt="Tech stack" /></p>
 
 <h4 align="center">💬 Languages</h4>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark" alt="Languages" />
+</p>
+
+<h4 align="center">🌐 Web &amp; Mobile</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,flutter,expo&theme=dark" alt="Web and mobile" />
+</p>
+
+<h4 align="center">⚙️ Backend &amp; Databases</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,mysql,supabase,firebase&theme=dark" alt="Backend and databases" />
 </p>
 
 <h4 align="center">📊 Data &amp; AI Tools</h4>
@@ -83,19 +76,9 @@ Connects food donors, NGOs, volunteers and recipients with maps and live trackin
   <img src="https://img.shields.io/badge/PYTORCH-4338CA?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
 </p>
 
-<h4 align="center">🌐 Web &amp; Mobile</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,flutter,expo&theme=dark" alt="Frontend" />
-</p>
-
-<h4 align="center">⚙️ Backend &amp; Databases</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,mysql,supabase,firebase&theme=dark" alt="Backend" />
-</p>
-
 <h4 align="center">🛠️ Tools &amp; Platforms</h4>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,canva,vercel,netlify,render&theme=dark" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,canva,vercel,netlify,render&theme=dark" alt="Tools and platforms" />
 </p>
 
 <h4 align="center">🧠 Concepts &amp; Interests</h4>
@@ -113,7 +96,8 @@ Connects food donors, NGOs, volunteers and recipients with maps and live trackin
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
-<h3 align="center">📈 Stats</h3>
+<!-- ═══════════ 04 · STATS ═══════════ -->
+<p align="center"><img src="./assets/sec-stats.svg" width="100%" alt="GitHub stats" /></p>
 
 <table align="center">
 <tr>
@@ -126,8 +110,14 @@ Connects food donors, NGOs, volunteers and recipients with maps and live trackin
 </tr>
 </table>
 
-<h3 align="center">🧊 Isometric Contributions</h3>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohillanikhlesh2510&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&langs_count=8" alt="Top languages" width="50%" />
+</p>
 
+<!-- ═══════════ 05 · CONTRIBUTIONS ═══════════ -->
+<p align="center"><img src="./assets/sec-contrib.svg" width="100%" alt="Contributions" /></p>
+
+<h4 align="center">🧊 Isometric Contributions</h4>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-gitblock.svg" />
@@ -135,8 +125,7 @@ Connects food donors, NGOs, volunteers and recipients with maps and live trackin
   </picture>
 </p>
 
-<h3 align="center">🐍 Contribution Snake</h3>
-
+<h4 align="center">🐍 Contribution Snake</h4>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rohillanikhlesh2510/rohillanikhlesh2510/output/github-snake.svg" />
@@ -144,17 +133,20 @@ Connects food donors, NGOs, volunteers and recipients with maps and live trackin
   </picture>
 </p>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
-
-<h3 align="center">📬 Reach Me</h3>
+<!-- ═══════════ 06 · CONNECT ═══════════ -->
+<p align="center"><img src="./assets/sec-connect.svg" width="100%" alt="Let's connect" /></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nikhlesh-rohilla-82000a381/"><img src="https://img.shields.io/badge/LINKEDIN-4338CA?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:rohillanikhlesh7@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA580C?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://bharatgram.live"><img src="https://img.shields.io/badge/BHARATGRAM-4338CA?style=flat-square&logo=googlechrome&logoColor=white" alt="BharatGram" /></a>
-  <a href="https://sharebite-final.vercel.app/"><img src="https://img.shields.io/badge/SHAREBITE-EA580C?style=flat-square&logo=googlechrome&logoColor=white" alt="ShareBite" /></a>
+  <a href="https://www.linkedin.com/in/nikhlesh-rohilla-82000a381/"><img src="https://img.shields.io/badge/LINKEDIN-4338CA?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:rohillanikhlesh7@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA580C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://bharatgram.live"><img src="https://img.shields.io/badge/BHARATGRAM-4338CA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="BharatGram" /></a>
+  <a href="https://sharebite-final.vercel.app/"><img src="https://img.shields.io/badge/SHAREBITE-EA580C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="ShareBite" /></a>
 </p>
 
 <p align="center">
   <img src="./assets/quote.svg" width="70%" alt="The best way to predict the future is to invent it. Alan Kay" />
+</p>
+
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Build. Innovate. Engineer. Repeat." />
 </p>
