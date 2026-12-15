@@ -144,7 +144,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/quote.svg" width="70%" alt="The best way to predict the future is to invent it. Alan Kay" />
+  <img src="./assets/quote.svg" width="70%" alt="Make it work, make it right, make it fast. Kent Beck" />
 </p>
 
 <p align="center">
