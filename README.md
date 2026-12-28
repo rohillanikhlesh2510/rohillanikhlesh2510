@@ -102,7 +102,7 @@
 <table align="center">
 <tr>
 <td align="center" width="50%">
-  <img src="https://github-readme-stats.vercel.app/api?username=rohillanikhlesh2510&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=EA580C&count_private=true&include_all_commits=true" alt="GitHub stats" width="100%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=rohillanikhlesh2510&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=EA580C&count_private=true&include_all_commits=true" alt="GitHub stats" width="100%" />
 </td>
 <td align="center" width="50%">
   <img src="https://streak-stats.demolab.com?user=rohillanikhlesh2510&theme=tokyonight&hide_border=true&background=0D1117&ring=EA580C&fire=EA580C&currStreakLabel=60A5FA" alt="GitHub streak" width="100%" />
@@ -111,7 +111,7 @@
 </table>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohillanikhlesh2510&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&langs_count=8" alt="Top languages" width="50%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=rohillanikhlesh2510&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&langs_count=8" alt="Top languages" width="50%" />
 </p>
 
 <!-- ═══════════ 05 · CONTRIBUTIONS ═══════════ -->
