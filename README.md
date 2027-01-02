@@ -133,6 +133,11 @@
   </picture>
 </p>
 
+<h4 align="center">📈 Activity Graph</h4>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rohillanikhlesh2510&bg_color=0D1117&color=60A5FA&line=EA580C&point=FFFFFF&area=true&hide_border=true" alt="Nikhlesh's Contribution Graph" width="100%" />
+</p>
+
 <!-- ═══════════ 06 · CONNECT ═══════════ -->
 <p align="center"><img src="./assets/sec-connect.svg" width="100%" alt="Let's connect" /></p>
 
